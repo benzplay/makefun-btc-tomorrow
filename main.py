@@ -9,6 +9,9 @@ Friday's low $45,620, $45,000 the key options strike): thin
 Sunday liquidity sweeps that low, then the strike catches the
 fall at $45,380. No hedge, no second scenario. Stdlib only;
 prints the line and writes $MAKEFUN_OUTPUT_DIR/entry.txt.
+Revision after the first gate test: local run wrote 133 chars
+including the newline, inside the 160 cap, so the $45,380
+call ships exactly as written.
 """
 
 import os
